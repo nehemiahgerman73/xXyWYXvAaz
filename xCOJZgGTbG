@@ -1,0 +1,32 @@
+import random
+
+data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+random.shuffle(data)
+print(data)
+
+minimum = min(data)
+maximum = max(data)
+print("Minimum value:", minimum)
+print("Maximum value:", maximum)
+
+average = sum(data) / len(data)
+print("Average value:", average)
+
+if len(data) % 2 == 0:
+    median = (data[len(data)//2 - 1] + data[len(data)//2]) / 2
+else:
+    median = data[len(data)//2]
+print("Median value:", median)
+
+sorted_data = sorted(data)
+print("Sorted data:", sorted_data)
+
+random_number = random.choice(data)
+print("Random number from data:", random_number)
+
+data.append(11)
+print("Data after adding 11:", data)
+
+data.remove(5)
+print("Data after removing 5:", data)
